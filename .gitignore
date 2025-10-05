@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Env
+.venv/
+env/
+venv/
+
+# Django
+db.sqlite3
+staticfiles/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
